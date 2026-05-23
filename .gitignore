@@ -1,0 +1,15 @@
+*.class
+
+out/
+bin/
+build/
+dist/
+
+.vscode/
+.idea/
+*.iml
+
+.DS_Store
+Thumbs.db
+
+.env
